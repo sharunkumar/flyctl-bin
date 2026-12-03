@@ -1,13 +1,13 @@
 pkgbase = flyctl-bin
 	pkgdesc = Command line tools for fly.io services
-	pkgver = 0.5.24
+	pkgver = 0.5.26
 	pkgrel = 1
 	url = https://fly.io
 	arch = x86_64
 	license = Apache
 	provides = flyctl
 	conflicts = flyctl
-	source = flyctl-bin-0.5.24.tgz::https://github.com/superfly/flyctl/releases/download/v0.5.24/flyctl_0.5.24_Linux_x86_64.tar.gz
-	sha256sums = 1a5947c0d06f1dec7cec9034c4b9d773b67edcb02b98ca0585dbf4cb611cfc7b
+	source = flyctl-bin-0.5.26.tgz::https://github.com/superfly/flyctl/releases/download/v0.5.26/flyctl_0.5.26_Linux_x86_64.tar.gz
+	sha256sums = 71d9243d5bc339c53c4333a3c1d81feab75cb36a33ee9882468585fa7b2dd068
 
 pkgname = flyctl-bin
