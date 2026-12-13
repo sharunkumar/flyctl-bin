@@ -2,7 +2,7 @@
 # Contributor: Sharun Kumar <sharun@sharunkumar.com>
 
 pkgname="flyctl-bin"
-pkgver="0.5.32"
+pkgver="0.5.33"
 pkgrel="1"
 pkgdesc="Command line tools for fly.io services"
 arch=("x86_64")
@@ -12,7 +12,7 @@ depends=()
 provides=("flyctl")
 conflicts=("flyctl")
 source=("$pkgname-$pkgver.tgz::https://github.com/superfly/flyctl/releases/download/v${pkgver}/flyctl_${pkgver}_Linux_x86_64.tar.gz")
-sha256sums=('02a3265d23692f611ab0273b73626001af8abbd1a29a298a7d325f301b65bc00')
+sha256sums=('56468699d01cdc278ad5b6269e7f5f74bc0ab63863f96c4c1b8f0873881d6a57')
 
 package() {
     mkdir -p "$pkgdir/usr/bin"
